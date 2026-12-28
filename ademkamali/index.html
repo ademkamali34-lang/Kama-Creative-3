@@ -184,6 +184,7 @@ k.onclick=gec;for(const o of ['wheel','keydown','touchmove'])addEventListener(o,
 <style>
 .hh{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:end;margin-bottom:clamp(40px,5vw,64px)}
 .hh img{width:100%;height:auto}
+.hh{position:relative}.hh .cer{position:absolute;right:0;top:0;width:clamp(76px,9.4vw,124px);padding:clamp(6px,.75vw,10px);background:#08080a;border:2px solid #d8d7d3;box-shadow:0 14px 26px #000c}
 .hh h2{margin-bottom:18px}
 .hh p{font-size:clamp(19px,1.75vw,23px);line-height:1.48;letter-spacing:-.012em;max-width:50ch;text-wrap:pretty}
 .dn li{display:grid;grid-template-columns:200px minmax(0,1fr) minmax(0,1.5fr);gap:2px 28px;padding:18px 0;border-top:1px solid var(--line)}
@@ -191,7 +192,7 @@ k.onclick=gec;for(const o of ['wheel','keydown','touchmove'])addEventListener(o,
 .dn h3,.ar h3{font-size:16px;line-height:1.52;font-weight:600}.dn h3 span{display:block;font-weight:400}
 .ar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px;border-top:1px solid var(--line);padding-top:26px;margin-top:10px}
 @media(max-width:800px){.dn li{grid-template-columns:minmax(0,1fr)}.ar{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:620px){.hh{grid-template-columns:minmax(0,1fr)}.hh img{max-width:240px}}
+@media(max-width:620px){.hh{grid-template-columns:minmax(0,1fr)}.hh img:not(.cer){max-width:min(240px,64vw)}}
 .il{margin-top:clamp(64px,8vw,120px);border-top:1px solid var(--line)}
 .il .k{padding-top:44px;padding-bottom:56px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:22px 40px}
 .il .em{font-size:clamp(20px,2.5vw,34px);font-weight:500;text-underline-offset:8px;text-decoration-thickness:1px;overflow-wrap:anywhere}
@@ -199,7 +200,7 @@ k.onclick=gec;for(const o of ['wheel','keydown','touchmove'])addEventListener(o,
 .il .d>*{min-height:44px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:5px;font-weight:550}
 </style>
 <section class="k" id="hakkimda">
-  <div class="hh"><img src="img/adem-portre.webp" width="960" height="1200" loading="lazy" alt="Adem Kamali’nin portresi"><div><h2>Hakkımda</h2><p>6 yılı aşkın süredir ajanslarda ve kurumsal tarafta marka kimliği, sosyal medya, web sitesi ve reklam filmi tasarlıyorum. Bugün Dinamik Otomotiv’de yedek parça markalarının içeriklerini hazırlıyorum.</p></div></div>
+  <div class="hh"><img src="img/adem-portre.webp" width="960" height="1200" loading="lazy" alt="Adem Kamali’nin portresi"><img class="cer" src="img/ata-cerceve.webp" width="480" height="600" loading="lazy" alt="Çerçevede Mustafa Kemal Atatürk portresi"><div><h2>Hakkımda</h2><p>6 yılı aşkın süredir ajanslarda ve kurumsal tarafta marka kimliği, sosyal medya, web sitesi ve reklam filmi tasarlıyorum. Bugün Dinamik Otomotiv’de yedek parça markalarının içeriklerini hazırlıyorum.</p></div></div>
   <ol class="dn">
     <li><span class="y">Temmuz 2023’ten bugüne</span><h3>Grafik Tasarım Uzmanı<span>Dinamik Otomotiv</span></h3><p>Sosyal medya içerikleri, ürün ve reklam filmleri, lansman kampanyaları, 40. yıl logosu dahil kurumsal kimlik işleri.</p></li>
     <li><span class="y">2021 – 2022</span><h3>Jr. Sanat Yönetmeni<span>Tuluad Reklam Ajansı</span></h3><p>Kampanya fikirleri, görsel konseptler, dijital ve basılı mecra tasarımları.</p></li>
@@ -214,15 +215,6 @@ k.onclick=gec;for(const o of ['wheel','keydown','touchmove'])addEventListener(o,
     <div><h3>Eğitim ve sertifikalar</h3><p>Bilgisayar Destekli Reklam ve Tasarım, 128 saat, MEB onaylı bitirme belgesi, İSMEK, 2018. After Effects, Boğaziçi Üniversitesi. Erasmus+ “Boost Your Green”, Romanya.</p></div>
   </div>
 </section>
-<style>
-.ata{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);align-items:center}
-.ata img{grid-area:1/2;width:100%;height:auto;-webkit-mask:linear-gradient(90deg,#0000,#000 34%,#000 80%,#0000),linear-gradient(#0000,#000 14%,#000 74%,#0000);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#0000,#000 34%,#000 80%,#0000),linear-gradient(#0000,#000 14%,#000 74%,#0000);mask-composite:intersect}
-.ata blockquote{grid-area:1/1;margin:0;position:relative;z-index:1}
-.ata p{font-size:clamp(23px,2.35vw,33px);line-height:1.32;letter-spacing:-.022em;text-wrap:balance}
-.ata cite{display:block;margin-top:18px;font-style:normal;color:var(--sub)}
-@media(max-width:760px){.ata{grid-template-columns:minmax(0,1fr)}.ata img{grid-area:auto;-webkit-mask-image:linear-gradient(#000 70%,#0000);mask:linear-gradient(#000 70%,#0000)}.ata blockquote{grid-area:auto;margin-top:8px}}
-</style>
-<section class="k" id="ataturk"><figure class="ata" style="margin:0"><img src="img/ataturk.webp" width="1202" height="677" loading="lazy" alt="Mustafa Kemal Atatürk"><blockquote><p>“Sanatsız kalan bir milletin hayat damarlarından biri kopmuş demektir.”</p><cite>Mustafa Kemal Atatürk</cite></blockquote></figure></section>
 </main>
 <footer class="il" id="iletisim"><div class="k"><a class="em" href="mailto:ademkamali34@hotmail.com">ademkamali34@hotmail.com</a><div class="d"><button type="button" id="kop" aria-live="polite">Adresi kopyala</button><a href="tel:+905356682534">0535 668 25 34</a><a href="https://www.behance.net/ademkamalicreative" target="_blank" rel="noopener">Behance</a></div></div></footer>
 
