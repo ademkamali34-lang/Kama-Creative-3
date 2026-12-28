@@ -37,25 +37,42 @@ nav{display:flex;gap:26px}nav a{text-decoration:none;font-weight:550;font-size:1
 .cart{background:#ffffff1f;color:#fff;min-height:44px;padding:8px 16px;white-space:nowrap}
 .cart:hover{background:#ffffff33}
 @media(max-width:820px){nav{display:none}header .in{height:64px;gap:12px}.logo{font-size:20px}}
+header{background:none;margin-bottom:-88px;transition:background .35s}header .in{height:88px;border-bottom:1px solid #ffffff24;transition:height .35s,border-color .35s}
+header.dolu{background:var(--deep)}header.dolu .in{height:72px;border-color:transparent}
+header .no{font-weight:600;font-size:16px;text-decoration:none;white-space:nowrap;padding:12px 0}header .no:hover{text-decoration:underline;text-underline-offset:6px}
+header .cart{background:#fff;color:var(--deep)}header .cart:hover{background:#dff3f4}
+@media(max-width:1000px){header .no{display:none}}@media(max-width:820px){header{margin-bottom:-68px}header .in,header.dolu .in{height:64px}}
 </style>
-<header><div class="in">
+<header id="ust"><div class="in">
   <a class="logo" href="#ana">Dağıstan<small>Kalıp Makina Plastik</small></a>
   <nav aria-label="Ana menü"><a href="#firma">Firma</a><a href="#ihracat">İhracat</a><a href="#icinde">Filtre kabı</a></nav>
-  <a class="btn cart" href="#iletisim">Bize ulaşın</a>
+  <a class="no" href="tel:+902163643172">0216 364 31 72</a>
+  <a class="btn cart" href="#iletisim">Teklif alın</a>
 </div></header>
 
 <main>
 <style>
-#ana{position:relative;background:var(--deep);color:#fff;min-height:min(calc(100svh - 72px),860px);display:grid;align-items:end;overflow:hidden}
-#ana video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-#ana::after{content:"";position:absolute;inset:0;background:linear-gradient(75deg,#07262df0 0%,#07262db0 36%,#07262d00 72%),linear-gradient(0deg,#07262d99,#07262d00 45%)}
-#ana .top{position:relative;z-index:1;width:calc(100% - 2*var(--g));padding:120px 0 clamp(36px,5vw,72px)}
-#ana h1{font-size:clamp(35px,5.2vw,68px);max-width:13.5em}
-#ana .lead{font-size:clamp(17px,1.5vw,20px);max-width:44ch;margin-top:20px}
-.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.stop{position:absolute;z-index:2;right:var(--g);top:24px;width:50px;height:50px;border-radius:50%;border:1.5px solid #fff;background:#07262d80;cursor:pointer;display:grid;place-items:center}
-.stop i{width:14px;height:16px;border:solid #fff;border-width:0 4px}.still .stop i{border-width:8px 0 8px 14px;border-color:transparent transparent transparent #fff;width:0;height:0;margin-left:4px}
-@media(max-width:820px){#ana{min-height:calc(100svh - 64px)}#ana::after{background:linear-gradient(0deg,#07262df2 18%,#07262d99 58%,#07262d1a)}}
+#ana{position:relative;background:#051b21;color:#fff;height:100vh;height:100svh;min-height:700px;max-height:1080px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;isolation:isolate}
+#film{position:absolute;z-index:-3;top:0;left:15%;width:88%;height:100%;object-fit:cover}
+#ana::before{content:"";position:absolute;z-index:-2;inset:0;background:linear-gradient(90deg,#051b21 15%,#051b21d6 34%,#051b2166 54%,#051b2100 74%),linear-gradient(0deg,#051b21f2 0%,#051b2199 20%,#051b2100 46%),linear-gradient(180deg,#051b21b8,#051b2100 20%)}
+#ana .cz{position:absolute;z-index:-1;top:88px;bottom:0;left:var(--g);right:var(--g);max-width:1240px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);pointer-events:none}
+#ana .cz i{border-left:1px solid #ffffff14}#ana .cz i:first-child{border-color:transparent}
+#ana .top{width:calc(100% - 2*var(--g));margin-block:auto 0;padding:110px 0 clamp(34px,6vh,72px)}
+#ana h1{font-size:clamp(36px,4.9vw,74px);max-width:11.4em;letter-spacing:-.022em;line-height:1.04}
+#ana .lead{font-size:clamp(17px,1.35vw,20px);max-width:43ch;margin-top:24px;color:#e3f1f2}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}.acts .btn{min-height:56px;padding:14px 28px}
+.sah{margin:0 auto;width:calc(100% - 2*var(--g));display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding-bottom:clamp(22px,3.6vh,38px)}
+.sah button{position:relative;border:0;background:none;color:#fff;text-align:left;font:400 16px/1.45 Onest,Arial,sans-serif;padding:20px 28px 6px 0;cursor:pointer;opacity:.62;transition:opacity .4s}
+.sah button+button{padding-left:24px}
+.sah button::before,.sah em{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:#ffffff38}.sah em{background:var(--turq);transform:scaleX(var(--p,0));transform-origin:left}
+.sah b{display:block;font-size:clamp(18px,1.5vw,22px);font-weight:650;margin-bottom:4px}.sah span{display:block;color:#cfe3e5;font-size:15px;max-width:34ch}
+.sah button.on,.sah button:hover{opacity:1}
+.stop{position:absolute;z-index:2;right:var(--g);bottom:clamp(150px,20vh,190px);width:46px;height:46px;border-radius:50%;border:1.5px solid #ffffffa6;background:#051b2166;cursor:pointer;display:grid;place-items:center}
+.stop i{width:12px;height:14px;border:solid #fff;border-width:0 4px}.still .stop i{border-width:7px 0 7px 12px;border-color:transparent transparent transparent #fff;width:0;height:0;margin-left:3px}
+@media(min-width:1378px){.stop{right:calc(50% - 620px)}}
+.gir .sah{animation:satir .9s cubic-bezier(.16,.9,.24,1) 1.5s backwards}
+.wa{transition:opacity .3s,transform .3s}.wa.sak{opacity:0;transform:translateY(20px);pointer-events:none}
+@media(max-width:820px){#ana{min-height:620px}#film{left:0;width:100%}#ana::before{background:linear-gradient(0deg,#051b21 12%,#051b21d9 46%,#051b2140 74%,#051b2199)}#ana .cz{display:none}#ana .top{padding-top:90px;padding-bottom:26px}.sah button,.sah button+button{padding:12px 8px 0 0}.sah b{font-size:15px;line-height:1.25}.sah span{display:none}.stop{bottom:auto;top:84px}.acts .btn{min-height:50px;padding:12px 20px}}
 /* fare ışığı: imlecin çevresindeki harfler parlar */
 @property --isik{syntax:'<length>';inherits:true;initial-value:0px}
 #ana h1{--isik:0px;transition:--isik .45s ease-out}#ana h1.fare{--isik:210px}
@@ -70,11 +87,13 @@ nav{display:flex;gap:26px}nav a{text-decoration:none;font-weight:550;font-size:1
 </style>
 <section id="ana" class="gir">
   <video id="film" src="acilis.mp4" poster="acilis.jpg" autoplay muted loop playsinline aria-hidden="true"></video>
+  <div class="cz" aria-hidden="true"><i></i><i></i><i></i></div>
   <div class="top in">
     <h1><span class="w"><span style="--i:0">Filtre</span></span> <span class="w"><span style="--i:1">kabını</span></span> <span class="w"><span style="--i:2">kalıbından</span></span> <span class="w"><span style="--i:3">başlayarak</span></span> <span class="w"><span style="--i:4">üretiyoruz.</span></span></h1>
     <p class="lead">1971'den beri kalıp, plastik enjeksiyon ve su arıtma ürünleri. Bayiler, montaj firmaları ve sanayi için doğrudan üreticiden.</p>
     <div class="acts"><a class="btn" href="#icinde">Filtre kabını inceleyin</a><a class="btn line" href="#iletisim">Bize ulaşın</a></div>
   </div>
+  <div class="sah in" id="sah" role="group" aria-label="İş kollarımız"><button data-t="0" class="on"><em></em><b>Kalıp imalatı</b><span>Kalıbı kendi atölyemizde işliyoruz.</span></button><button data-t="4.8"><em></em><b>Plastik enjeksiyon</b><span>Parçaları kendi parkurumuzda basıyoruz.</span></button><button data-t="8.67"><em></em><b>Su arıtma</b><span>Filtre kabı, kartuş ve cihaz üretiyoruz.</span></button></div>
   <button class="stop" id="stop" aria-label="Hareketi durdur" title="Hareketi durdur"><i></i></button>
 </section>
 
@@ -196,6 +215,15 @@ const $=i=>document.getElementById(i);
 {const a=$('ana'),h=a.querySelector('h1'),W=[...h.querySelectorAll('.w>span')];let sil=0;
   a.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;clearTimeout(sil);for(const w of W){const b=w.getBoundingClientRect();w.style.setProperty('--x',e.clientX-b.left+'px');w.style.setProperty('--y',e.clientY-b.top+'px')}h.classList.add('iz');requestAnimationFrame(()=>h.classList.add('fare'))});
   a.addEventListener('pointerleave',()=>{h.classList.remove('fare');sil=setTimeout(()=>h.classList.remove('iz'),500)})}
+
+// Menü ve WhatsApp düğmesi: açılıştan çıkınca belirir
+{const u=()=>{$('ust').classList.toggle('dolu',scrollY>40);$('wa').classList.toggle('sak',scrollY<innerHeight*.6)};addEventListener('scroll',u,{passive:true});u()}
+
+// Alt şerit videonun sahnelerini izler, tıklanınca o sahneye gider
+{const v=$('film'),B=[...$('sah').children],T=[0,4.8,8.67,14.37];
+  const yaz=()=>{const t=v.currentTime;B.forEach((b,i)=>{b.classList.toggle('on',t>=T[i]&&t<T[i+1]);b.style.setProperty('--p',Math.min(1,Math.max(0,(t-T[i])/(T[i+1]-T[i]))))});if(!v.paused)requestAnimationFrame(yaz)};
+  v.addEventListener('play',yaz);v.addEventListener('seeked',yaz);
+  $('sah').addEventListener('click',e=>{const b=e.target.closest('button');if(b)v.currentTime=+b.dataset.t+.02})}
 
 // Hareket: tek düğme bütün hareketi durdurur
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;let still=calm,H=null,seen3d=false;const inView=new Set();
