@@ -24,7 +24,7 @@ h2{font-size:clamp(28px,2.9vw,40px);line-height:1.12;font-weight:500;letter-spac
 b{font-weight:600}
 :focus-visible{outline:2px solid currentColor;outline-offset:4px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.k{max-width:calc(1120px + 2*var(--pad));margin:auto;padding:clamp(64px,8vw,120px) var(--pad) 0}
+.k{max-width:calc(1120px + 2*var(--pad));margin:auto;padding:clamp(56px,6.2vw,92px) var(--pad) 0}
 .ad2{display:block;font-size:17px;line-height:1.35;font-weight:600}.alt2{display:block;color:var(--sub);line-height:1.4}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -85,8 +85,9 @@ b{font-weight:600}
 #rs{--k:clamp(250px,31%,340px);display:flex;gap:24px}#rs>*{flex:0 0 var(--k)}#rs>.bes{flex-basis:calc(var(--k)*4/3 + 2px)}
 .genis #rs .set{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
 .genis #rs .bes .set{grid-template-columns:repeat(4,minmax(0,1fr))}.bes .set button:first-child{grid-area:1/1/3/3;aspect-ratio:auto;background:url(img/brx-1.webp) center/cover}
-.yedi .set{grid-template-columns:repeat(7,minmax(0,1fr))}.yedi .set button{background-size:700% 100%;background-position:calc(var(--c)*16.6667%) 0}
-@media(max-width:760px){.genis.yedi .set{grid-template-columns:repeat(5,minmax(0,1fr))}.yedi .set button:first-child{grid-area:1/1/3/3;aspect-ratio:auto;background:url(img/dnm-1.webp) center/cover}}
+.genis #rs .yedi .set{grid-template-columns:repeat(5,minmax(0,1fr))}.yedi .set button{background-size:700% 100%;background-position:calc(var(--c)*16.6667%) 0}.yedi .set button:first-child{grid-area:1/1/3/3;aspect-ratio:auto;background:url(img/dnm-1.webp) center/cover}
+#rs>.yedi{flex-basis:min(calc(var(--k)*5/3 + 4px),86vw)}
+#rs{margin-top:-5px}.genis>.ok{margin-top:-22px}
 .ok{display:flex;justify-content:flex-end;gap:8px;margin-bottom:12px}.ok button{width:44px;height:44px;border:1px solid #55565f;border-radius:50%;display:grid;place-items:center}.ok button:disabled{opacity:.3;cursor:default}.ok svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2}
 .ok[hidden]{display:none}
 #kimlik{position:relative}
@@ -252,8 +253,8 @@ const KAPAK={kavis:'kavis-amblem',tasdelen:'tasdelen-dik',ilan1:'ilan-newada-k',
 /* görsel, ad, açıklama, video, en/boy */
 const FL=[['kraftvoll','Kraftvoll motor yağı','Ürün reklam filmi','kraftvoll1'],['brembo','Brembo','Tanıtım filmi','brembo-tanitim'],['ai','Newada ve İstanbul','Yapay zekâ ile reklam sahneleri','ai-video'],['yol','Yeni bir yola çıkıyoruz','Duyuru filmi','yeni-yol'],['cumhuriyet','Geleceğin Parçaları','29 Ekim filmi','cumhuriyet'],['ankara','Sektörün Gücü','Ankara etkinlik filmi','ankara'],['michelin','Michelin triger seti','Dikey ürün filmi','michelin',.75],['braxis','Braxis','Marka tanıtım filmi','braxis2']];
 
-const KS=['formiva','brx','mira','lune','dentora'],kart=k=>`<div class="${/oris|kraftvoll/.test(k)?'genis':k==='dnm'?'genis yedi':k==='brx'?'bes':''}"><div class="set" style="--g:url(img/set-${k}.webp);--o:${{oris:.75}[k]||.8}">${S[k][2].map((_,j)=>`<button type="button" data-s="${k}" data-j="${j}" style="--c:${k==='dnm'?j:j%3};--r:${k==='dnm'?0:j/3|0}" aria-label="${S[k][0]}, ${j+1}. gönderiyi büyüt"></button>`).join('')}</div><b class="ad2">${S[k][0]}</b><span class="alt2">${S[k][1]}</span></div>`;
-$('sg').innerHTML=['oris','zirvex','eksen'].map(kart).join('')+`<div class="genis"><div class="ray" id="rs">${KS.map(kart).join('')}</div></div>`+kart('dnm')+kart('kraftvoll');
+const KS=['formiva','brx','dnm','mira','kraftvoll','lune','dentora'],kart=k=>`<div class="${k==='oris'?'genis':k==='dnm'?'yedi':k==='brx'?'bes':''}"><div class="set" style="--g:url(img/set-${k}.webp);--o:${{oris:.75}[k]||.8}">${S[k][2].map((_,j)=>`<button type="button" data-s="${k}" data-j="${j}" style="--c:${k==='dnm'?j:j%3};--r:${k==='dnm'?0:j/3|0}" aria-label="${S[k][0]}, ${j+1}. gönderiyi büyüt"></button>`).join('')}</div><b class="ad2">${S[k][0]}</b><span class="alt2">${S[k][1]}</span></div>`;
+$('sg').innerHTML=['oris','zirvex','eksen'].map(kart).join('')+`<div class="genis"><div class="ray" id="rs">${KS.map(kart).join('')}</div></div>`;
 $('wg').innerHTML=[['ori','#4a1d28'],['remik','#c9302c']].map(([k,z])=>`<div><button type="button" class="sh" data-s="${k}" data-j="0" style="--z:${z}" aria-label="${S[k][0]} sitesinin ekranlarını aç"><span class="br"><img src="img/${k}-uzun.webp" loading="lazy" alt=""></span><span class="tl"><img src="img/${k}-m.webp" loading="lazy" alt=""></span></button><div class="at"><div><b class="ad2">${S[k][0]}</b><span class="alt2">${S[k][1]}</span></div>${S[k][3]?`<a href="${S[k][3][0]}" target="_blank" rel="noopener">${S[k][3][1]}</a>`:''}</div></div>`).join('');
 const etk=k=>S[k][2].map((x,j)=>`<button type="button" data-s="${k}" data-j="${j}" aria-label="${S[k][0]}, ${j+1}. etiketi büyüt"><img src="img/${x.replace('-tam','')}.webp" loading="lazy" alt=""></button>`).join('');$('ey').innerHTML=etk('yag');$('ec').innerHTML=etk('cc');$('eu').innerHTML=etk('urun');[...$('eu').children].forEach((b,i)=>b.style.setProperty('--h',[98,96,84,80,90,84,96,98][i]));
 $('iz').innerHTML=['kavis','bakim','tasdelen','aku','ilan1','istanbul','bio','katalog','ilan3'].map(k=>`<button type="button" data-s="${k}" data-j="0"><span class="c"><img src="img/${KAPAK[k]||S[k][2][0]}.webp" loading="lazy" alt=""></span><b class="ad2">${S[k][0]}</b><span class="alt2">${S[k][1]}</span></button>`).join('');
