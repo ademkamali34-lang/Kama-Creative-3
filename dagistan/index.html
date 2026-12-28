@@ -25,8 +25,37 @@ a{color:inherit}img{max-width:100%;display:block}
 [hidden]{display:none!important}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<script>if(!location.hash&&!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('intro')</script>
 </head>
 <body>
+<style>
+/* KAMA Creative introsu */
+#kama{display:none}
+.intro #kama{position:fixed;inset:0;z-index:100;display:grid;place-items:center;cursor:pointer;touch-action:none}
+.intro,.intro body{overflow:hidden}
+#kama .zem{position:absolute;inset:0;background:radial-gradient(70% 70% at 50% 46%,#18243d,#0f1729 60%,#0a101e)}
+#kama .yes{position:absolute;inset:0;background:#00b398;clip-path:inset(50%)}
+#kama svg{position:relative;width:min(58vw,560px);height:auto;overflow:visible}
+#kama .kh{clip-path:url(#km)}#kama .kh path{fill:#fff;animation:kh .95s cubic-bezier(.16,.9,.22,1) backwards;animation-delay:calc(.2s + var(--i)*.1s)}
+@keyframes kh{from{transform:translateY(185px)}}
+#kn{fill:#00b398;transform-box:fill-box;transform-origin:50% 100%;animation:kn .85s linear .78s backwards}
+@keyframes kn{0%{transform:translateY(-420px);opacity:0;animation-timing-function:cubic-bezier(.5,0,.9,.6)}20%{opacity:1}44%{transform:none;animation-timing-function:cubic-bezier(.2,.6,.4,1)}52%{transform:scale(1.35,.6)}68%{transform:translateY(-34px) scale(.95,1.06);animation-timing-function:cubic-bezier(.6,0,.9,.6)}86%{transform:none}92%{transform:scale(1.12,.86)}100%{transform:none}}
+#kama .ka path{fill:#00b398;animation:ka .6s cubic-bezier(.16,.9,.22,1) backwards;animation-delay:calc(1.2s + var(--i)*.035s)}
+@keyframes ka{from{transform:translateY(16px);opacity:0}}
+.intro:not(.acildi) #ana *{animation-play-state:paused!important}
+</style>
+<div id="kama" aria-label="KAMA Creative açılışı, geçmek için tıklayın"><div class="zem"></div><svg viewBox="11.4 0 693.0 250" role="img" aria-label="KAMA Creative Agency"><clipPath id="km" clipPathUnits="userSpaceOnUse"><rect x="-50" y="-20" width="900" height="191"/></clipPath><g class="kh"><path style="--i:0" d="M70.8 107 70.6 95.8 157.8 170H119.4L41.8 102L110.8 40.6H148.6ZM15.4 40.6H42V170H15.4Z"/></g><g class="kh"><path style="--i:1" d="M188.4 141.8V119.6H274V141.8ZM156.2 170 217 40.6H245.8L307.2 170H278.2L225 53.4H237.8L185 170Z"/></g><g class="kh"><path style="--i:2" d="M416.6 156.8H404L478.4 40.6H505V170H478.4V76L484.8 77.8L425.4 170H395.6L336.2 78.2L342.6 76.4V170H316V40.6H342.6Z"/></g><g class="kh"><path style="--i:3" d="M546 141.8V119.6H631.6V141.8ZM513.8 170 574.6 40.6H603.4L664.8 170H635.8L582.6 53.4H595.4L542.6 170Z"/></g><g class="ka"><path style="--i:0" d="M25.5 232.4Q22.2 232.4 20 231Q17.7 229.6 16.6 227.1Q15.4 224.5 15.4 221.2Q15.4 217.9 16.6 215.3Q17.7 212.8 20 211.4Q22.2 209.9 25.5 209.9Q29.2 209.9 31.6 211.9Q34.1 213.8 35 217L32.3 217.7Q31.6 215.3 29.9 213.9Q28.2 212.5 25.5 212.5Q23.1 212.5 21.5 213.6Q19.9 214.7 19 216.7Q18.2 218.6 18.2 221.2Q18.2 223.8 19 225.7Q19.8 227.7 21.4 228.8Q23.1 229.9 25.5 229.9Q28.2 229.9 29.9 228.5Q31.6 227.1 32.3 224.7L35 225.4Q34.1 228.6 31.6 230.5Q29.2 232.4 25.5 232.4Z"/><path style="--i:1" d="M68.5 232V210.4H77.1Q77.4 210.4 77.8 210.4Q78.2 210.4 78.7 210.5Q80.4 210.8 81.6 211.7Q82.8 212.7 83.4 214.1Q84 215.5 84 217.2Q84 219.7 82.7 221.6Q81.4 223.4 78.9 223.9L77.8 224H71.2V232ZM81.4 232 77.1 223.2 79.8 222.4 84.4 232ZM71.2 221.5H77Q77.3 221.5 77.6 221.5Q78 221.4 78.3 221.3Q79.4 221.1 80 220.5Q80.7 219.8 81 219Q81.3 218.1 81.3 217.2Q81.3 216.3 81 215.4Q80.7 214.6 80 213.9Q79.4 213.3 78.3 213.1Q78 213 77.6 213Q77.3 212.9 77 212.9H71.2Z"/><path style="--i:2" d="M118 232V210.4H131.6V212.9H120.7V219.7H129.8V222.2H120.7V229.5H131.6V232Z"/><path style="--i:3" d="M164 232 171.2 210.4H174.9L182.1 232H179.4L172.6 212H173.4L166.7 232ZM167.4 226.9V224.4H178.7V226.9Z"/><path style="--i:4" d="M220.7 232V212.9H213.3V210.4H230.7V212.9H223.3V232Z"/><path style="--i:5" d="M263.6 232V210.4H266.3V232Z"/><path style="--i:6" d="M306.3 232 299.1 210.4H301.9L308.1 229.2L314.5 210.4H317.3L310 232Z"/><path style="--i:7" d="M349.7 232V210.4H363.4V212.9H352.4V219.7H361.6V222.2H352.4V229.5H363.4V232Z"/><path style="--i:8" d="M432 232 439.2 210.4H442.9L450.2 232H447.4L440.6 212H441.5L434.7 232ZM435.5 226.9V224.4H446.7V226.9Z"/><path style="--i:9" d="M491.8 232.4Q489.6 232.4 487.8 231.7Q485.9 230.9 484.6 229.4Q483.3 228 482.6 225.9Q481.9 223.8 481.9 221.2Q481.9 217.8 483.1 215.2Q484.3 212.7 486.6 211.3Q488.8 210 491.8 210Q495.5 210 497.7 211.7Q499.9 213.3 500.7 216.3L498 216.8Q497.4 214.9 495.8 213.7Q494.3 212.5 492 212.5Q489.6 212.5 488 213.6Q486.4 214.7 485.5 216.6Q484.7 218.6 484.7 221.2Q484.7 223.8 485.5 225.7Q486.3 227.7 487.9 228.8Q489.6 229.9 492 229.9Q494.1 229.9 495.5 229.1Q496.9 228.3 497.7 226.8Q498.5 225.2 498.6 223.1H494V220.9H501.5Q501.5 221.2 501.5 221.6Q501.5 222 501.5 222.2Q501.5 225.1 500.4 227.5Q499.3 229.8 497.1 231.1Q495 232.4 491.8 232.4Z"/><path style="--i:10" d="M534.7 232V210.4H548.4V212.9H537.4V219.7H546.6V222.2H537.4V229.5H548.4V232Z"/><path style="--i:11" d="M582.2 232V210.4H584.9L596.2 227.3V210.4H598.9V232H596.2L584.9 215.1V232Z"/><path style="--i:12" d="M642.2 232.4Q639 232.4 636.7 231Q634.5 229.6 633.3 227.1Q632.1 224.5 632.1 221.2Q632.1 217.9 633.3 215.3Q634.5 212.8 636.7 211.4Q639 209.9 642.2 209.9Q646 209.9 648.4 211.9Q650.8 213.8 651.7 217L649 217.7Q648.4 215.3 646.7 213.9Q645 212.5 642.2 212.5Q639.8 212.5 638.2 213.6Q636.6 214.7 635.8 216.7Q635 218.6 635 221.2Q634.9 223.8 635.8 225.7Q636.6 227.7 638.2 228.8Q639.8 229.9 642.2 229.9Q645 229.9 646.7 228.5Q648.4 227.1 649 224.7L651.7 225.4Q650.8 228.6 648.4 230.5Q646 232.4 642.2 232.4Z"/><path style="--i:13" d="M690.4 232V223L683.2 210.4H686.3L691.8 220L697.3 210.4H700.4L693.1 223V232Z"/></g><rect id="kn" x="670.2" y="147.2" width="30.2" height="22.8"/></svg><div class="yes"></div></div>
+<script>
+// Nokta büyüyüp siteyi açar. Tıklama, tuş ya da kaydırma introyu geçer.
+if(document.documentElement.classList.contains('intro')){const K=document.getElementById('kama'),Y=K.querySelector('.yes'),kok=document.documentElement;let acik=false;
+  const ease=x=>x<.5?8*x**4:1-(-2*x+2)**4/2,cl=x=>Math.min(1,Math.max(0,x)),bit=()=>{kok.classList.remove('intro','acildi');K.remove()};
+  const ac=()=>{if(acik)return;acik=true;clearTimeout(z);const n=document.getElementById('kn').getBoundingClientRect(),W=innerWidth,H=innerHeight,cx=n.left+n.width/2,cy=Math.min(H,Math.max(0,n.top+n.height/2)),h0=n.width/2,R=Math.max(cx,W-cx,cy,H-cy)+4,t0=performance.now();let bas=false;
+    const step=t=>{const a=ease(cl((t-t0)/900)),b=ease(cl((t-t0-330)/900)),h=h0+(R-h0)*a,g=R*b;Y.style.clipPath=`inset(${cy-h}px ${W-cx-h}px ${H-cy-h}px ${cx-h}px)`;
+      if(b>0)K.style.clipPath=`polygon(evenodd,-9px -9px,${W+9}px -9px,${W+9}px ${H+9}px,-9px ${H+9}px,-9px -9px,${cx-g}px ${cy-g}px,${cx+g}px ${cy-g}px,${cx+g}px ${cy+g}px,${cx-g}px ${cy+g}px,${cx-g}px ${cy-g}px)`;
+      if(!bas&&b>.18){bas=true;const v=document.getElementById('film');if(v)v.currentTime=0;kok.classList.add('acildi')}
+      b<1?requestAnimationFrame(step):bit()};requestAnimationFrame(step)};
+  const z=setTimeout(ac,2350);K.addEventListener('pointerdown',ac);for(const e of['keydown','wheel'])addEventListener(e,ac,{once:true,passive:true});setTimeout(bit,7000)}
+</script>
 
 <style>
 header{position:sticky;top:0;z-index:20;background:var(--deep);color:#fff;padding:0 var(--g)}
